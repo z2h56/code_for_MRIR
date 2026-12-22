@@ -1,0 +1,7 @@
+numpy
+tqdm
+sentence-transformers
+scikit-learn
+networkx
+python-louvain
+ollama
